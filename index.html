@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Letter - Shubhankar Chavan for Paladion Networks</title>
+  <style>
+    :root {
+      --pal-red: #d02030;
+      --pal-red-hot: #d83840;
+      --pal-charcoal: #404040;
+      --pal-gray: #d0d0d0;
+      --atos-blue: #0066a1;
+      --atos-cyan: #00afd8;
+      --atos-teal: #00a59c;
+      --ink: #ffffff;
+      --muted: #b9c6d4;
+      --paper: #030407;
+      --panel: rgba(9, 12, 18, 0.86);
+      --panel-strong: rgba(12, 16, 24, 0.95);
+      --line: rgba(255, 255, 255, 0.16);
+      --shadow: 0 30px 95px rgba(0, 0, 0, 0.58);
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-height: 100%; background: var(--paper); }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 9%, rgba(208, 32, 48, 0.34), transparent 27rem),
+        radial-gradient(circle at 88% 5%, rgba(0, 175, 216, 0.28), transparent 25rem),
+        radial-gradient(circle at 74% 82%, rgba(0, 102, 161, 0.34), transparent 29rem),
+        linear-gradient(135deg, #030407 0%, #10131a 45%, #05070c 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    body::before {
+      opacity: 0.26;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, black 0%, transparent 78%);
+    }
+
+    body::after {
+      background:
+        linear-gradient(115deg, transparent 0 18%, rgba(208, 32, 48, 0.14) 18% 19%, transparent 19% 100%),
+        linear-gradient(26deg, transparent 0 56%, rgba(0, 175, 216, 0.14) 56% 57%, transparent 57% 100%),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.032) 0 1px, transparent 1px 86px);
+      opacity: 0.86;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0;
+    }
+
+    .letter-shell {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.035)),
+        var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+    }
+
+    .letter-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 6px;
+      z-index: 2;
+      background: linear-gradient(90deg, var(--pal-red), var(--pal-red-hot), var(--atos-blue), var(--atos-cyan));
+    }
+
+    .letter-shell::after {
+      content: "";
+      position: absolute;
+      width: 690px;
+      height: 690px;
+      right: -285px;
+      top: -275px;
+      border-radius: 50%;
+      background: conic-gradient(from 220deg, rgba(208, 32, 48, 0), rgba(208, 32, 48, 0.36), rgba(0, 102, 161, 0.30), rgba(0, 175, 216, 0.26), rgba(208, 32, 48, 0));
+      filter: blur(9px);
+      opacity: 0.62;
+      pointer-events: none;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px;
+      padding: 52px 54px 30px;
+      align-items: start;
+    }
+
+    .logo-card {
+      width: min(382px, 100%);
+      padding: 16px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(245, 248, 252, 0.94)),
+        #ffffff;
+      box-shadow: 0 20px 55px rgba(208, 32, 48, 0.18);
+    }
+
+    .pal-logo {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .company-badge {
+      width: fit-content;
+      margin-top: 24px;
+      padding: 9px 14px;
+      border: 1px solid rgba(208, 32, 48, 0.44);
+      border-radius: 999px;
+      background: rgba(208, 32, 48, 0.12);
+      color: #ffd6da;
+      font-size: 13px;
+      font-weight: 850;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 18px 0 0;
+      max-width: 720px;
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 0.94;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .role-gradient {
+      display: block;
+      background: linear-gradient(90deg, #ffffff 0%, #ffd7dc 30%, #8beaff 66%, #d8f7ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 40px rgba(208, 32, 48, 0.20);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .meta-card {
+      min-height: 106px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    }
+
+    .meta-label {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .meta-card strong {
+      display: block;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .signal-strip {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      min-height: auto;
+      padding: 14px;
+    }
+
+    .signal {
+      min-height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #f5fbff;
+      font-size: 12px;
+      font-weight: 850;
+      text-align: center;
+    }
+
+    .body {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 28px;
+      padding: 10px 54px 54px;
+    }
+
+    .letter-main { display: grid; gap: 22px; }
+
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.105), rgba(255, 255, 255, 0.035)),
+        rgba(5, 8, 13, 0.78);
+      padding: 26px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .salutation {
+      font-size: 20px;
+      font-weight: 850;
+      color: #ffffff;
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      color: #ffffff;
+      font-size: 21px;
+      letter-spacing: 0;
+    }
+
+    .section p {
+      margin: 0;
+      color: #dce7f2;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    .section p + p { margin-top: 14px; }
+    .highlight { color: #ffffff; font-weight: 850; }
+    .accent-red { color: #ff9aa3; }
+    .accent-blue { color: #8beaff; }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .pillar {
+      position: relative;
+      min-height: 130px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.035)),
+        rgba(255, 255, 255, 0.04);
+    }
+
+    .pillar::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 5px;
+      background: var(--stripe, var(--pal-red));
+      box-shadow: 0 0 24px var(--stripe, var(--pal-red));
+    }
+
+    .pillar h3 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 16px;
+      letter-spacing: 0;
+    }
+
+    .pillar p {
+      color: #bfccd9;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      padding: 9px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(208, 32, 48, 0.10);
+      color: #f8fbff;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .commitment {
+      position: relative;
+      overflow: hidden;
+      border-color: rgba(0, 175, 216, 0.36);
+      background:
+        linear-gradient(135deg, rgba(208, 32, 48, 0.16), rgba(0, 102, 161, 0.12) 48%, rgba(0, 175, 216, 0.15)),
+        var(--panel-strong);
+    }
+
+    .commitment::after {
+      content: "";
+      position: absolute;
+      inset: auto 22px 22px auto;
+      width: 132px;
+      height: 132px;
+      border: 1px solid rgba(0, 175, 216, 0.34);
+      border-radius: 28px;
+      transform: rotate(18deg);
+      opacity: 0.3;
+    }
+
+    .side-panel {
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+
+    .profile-card,
+    .mini-panel {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04)),
+        rgba(7, 10, 16, 0.80);
+    }
+
+    .profile-card { padding: 24px; }
+
+    .avatar {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--pal-red), var(--pal-red-hot) 42%, var(--atos-blue));
+      color: #ffffff;
+      font-size: 27px;
+      font-weight: 950;
+      box-shadow: 0 18px 52px rgba(208, 32, 48, 0.24);
+    }
+
+    .profile-card h2 {
+      margin: 18px 0 5px;
+      font-size: 25px;
+      letter-spacing: 0;
+    }
+
+    .profile-card .sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.065);
+      color: #eef8ff;
+      font-size: 13px;
+      font-weight: 750;
+      word-break: break-word;
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(208, 32, 48, 0.62);
+      background: rgba(208, 32, 48, 0.12);
+    }
+
+    .dot {
+      flex: 0 0 auto;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--dot, var(--pal-red));
+      box-shadow: 0 0 18px var(--dot, var(--pal-red));
+    }
+
+    .mini-panel { padding: 22px; }
+
+    .mini-panel h3 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #ffffff;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .mini-panel p {
+      margin: 0;
+      color: #cbd7e4;
+      font-size: 14px;
+      line-height: 1.64;
+    }
+
+    .soc-card {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .radar {
+      width: 92px;
+      height: 92px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, rgba(255, 255, 255, 0.10) 0 9%, transparent 10% 36%, rgba(0, 175, 216, 0.24) 37% 38%, transparent 39% 56%, rgba(208, 32, 48, 0.42) 57% 59%, transparent 60%),
+        conic-gradient(from 40deg, rgba(0, 175, 216, 0.88), rgba(208, 32, 48, 0.22), rgba(0, 175, 216, 0.12));
+      color: #ffffff;
+      font-size: 26px;
+      font-weight: 950;
+      box-shadow: 0 0 42px rgba(0, 175, 216, 0.18);
+    }
+
+    .closing {
+      position: relative;
+      z-index: 3;
+      padding: 0 54px 54px;
+    }
+
+    .signature {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+      margin-bottom: 26px;
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .signature p {
+      margin: 0;
+      color: #cbd8e6;
+      line-height: 1.6;
+    }
+
+    .signature strong {
+      display: block;
+      margin-top: 4px;
+      color: #ffffff;
+      font-size: 22px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--pal-red), var(--atos-cyan));
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 950;
+      box-shadow: 0 18px 42px rgba(208, 32, 48, 0.24);
+      white-space: nowrap;
+    }
+
+    .wish {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(26px, 5vw, 46px);
+      border: 1px solid rgba(208, 32, 48, 0.40);
+      border-radius: 28px;
+      background:
+        linear-gradient(110deg, rgba(208, 32, 48, 0.30), rgba(0, 102, 161, 0.24) 50%, rgba(0, 175, 216, 0.24)),
+        rgba(255, 255, 255, 0.07);
+      box-shadow:
+        0 0 80px rgba(208, 32, 48, 0.18),
+        inset 0 0 54px rgba(0, 175, 216, 0.08);
+    }
+
+    .wish::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.18;
+    }
+
+    .wish h2 {
+      position: relative;
+      margin: 0;
+      max-width: 980px;
+      font-size: clamp(30px, 5vw, 58px);
+      line-height: 1.04;
+      letter-spacing: 0;
+      text-shadow:
+        0 0 20px rgba(255, 255, 255, 0.18),
+        0 0 52px rgba(208, 32, 48, 0.34);
+    }
+
+    .print-note {
+      margin-top: 16px;
+      color: rgba(255, 255, 255, 0.46);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero, .body, .signature { grid-template-columns: 1fr; }
+      .body { padding-top: 4px; }
+      .signature { align-items: start; }
+      .cta { width: fit-content; }
+    }
+
+    @media (max-width: 640px) {
+      .page { width: min(100% - 18px, 1120px); padding: 9px 0; }
+      .letter-shell { border-radius: 20px; }
+      .hero, .body, .closing { padding-left: 18px; padding-right: 18px; }
+      .hero { padding-top: 34px; }
+      .meta-grid, .pillar-grid, .signal-strip, .soc-card { grid-template-columns: 1fr; }
+      .section, .profile-card, .mini-panel, .signature { border-radius: 18px; }
+      .tag { white-space: normal; }
+    }
+
+    @media print {
+      body {
+        background: #030407;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .page { width: 100%; padding: 0; }
+      .letter-shell { border-radius: 0; box-shadow: none; }
+      .contact-link:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="letter-shell" aria-label="Application letter for Paladion Networks">
+      <header class="hero">
+        <section>
+          <div class="logo-card" aria-label="Paladion Networks logo">
+            <img class="pal-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Paladion_Networks.jpg" alt="Paladion Networks" />
+          </div>
+          <div class="company-badge">Application letter - Paladion Networks, now part of Atos</div>
+          <h1>
+            Managed Security Analyst / Threat Analyst
+            <span class="role-gradient">for AI-driven security operations.</span>
+          </h1>
+        </section>
+
+        <aside class="meta-grid" aria-label="Role metadata">
+          <div class="meta-card">
+            <span class="meta-label">Company</span>
+            <strong>Paladion Networks, now part of Atos</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Type</span>
+            <strong>MSSP</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Focus</span>
+            <strong>Managed Security Services, SOC, Threat Intelligence</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Submission</span>
+            <strong><a href="mailto:careers@paladion.net">careers@paladion.net</a></strong>
+          </div>
+          <div class="meta-card signal-strip" aria-label="SOC workflow">
+            <span class="signal">Monitor</span>
+            <span class="signal">Correlate</span>
+            <span class="signal">Investigate</span>
+            <span class="signal">Respond</span>
+          </div>
+        </aside>
+      </header>
+
+      <section class="body">
+        <div class="letter-main">
+          <section class="section">
+            <p class="salutation">Dear Paladion Networks / Atos Security Hiring Team,</p>
+            <p>
+              I am Shubhankar Chavan from MIT-ADT University, writing to express my interest in the
+              <span class="highlight">Managed Security Analyst / Threat Analyst</span> opportunity with Paladion Networks, now part of Atos.
+              Paladion's legacy in managed security services and Atos' global cybersecurity scale make this role especially exciting to me because it sits directly at the intersection of SOC operations, threat intelligence, MDR, and AI-assisted security response.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>Why Paladion / Atos</h2>
+            <p>
+              Paladion has been recognized as a leader in cloud-native Managed Detection and Response, with AI-driven technology for threat anticipation, detection, and response. Atos' acquisition strengthened that capability by bringing Paladion's MDR centers, SOC expertise, and AIsaac artificial intelligence platform into a wider global cybersecurity portfolio.
+            </p>
+            <p>
+              I am drawn to this environment because it is practical, high-signal, and mission-critical. A strong SOC is not only about alerts; it is about <span class="accent-red">triage quality, threat context, incident discipline, and fast action</span>. That is the kind of security work I want to grow into and contribute to.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>What I Bring</h2>
+            <p>
+              I bring curiosity for threat behavior, discipline for investigation workflows, and a strong interest in managed security operations. I want to help teams convert telemetry and alerts into clear analysis, confident escalation, and meaningful risk reduction.
+            </p>
+
+            <div class="pillar-grid">
+              <article class="pillar" style="--stripe: var(--pal-red);">
+                <h3>Managed Security Services</h3>
+                <p>Interest in continuous monitoring, customer-focused security delivery, escalation hygiene, and repeatable SOC workflows.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--atos-cyan);">
+                <h3>SOC Operations</h3>
+                <p>Focus on alert triage, log review, correlation, incident notes, and clear handoff from detection to response.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--atos-blue);">
+                <h3>Threat Intelligence</h3>
+                <p>Motivation to understand adversary tactics, indicators, patterns, and the context behind security events.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--atos-teal);">
+                <h3>AI-Driven SecOps</h3>
+                <p>Interest in AI-assisted detection, prioritization, automation, and analyst workflows that reduce response time.</p>
+              </article>
+            </div>
+
+            <div class="tags" aria-label="Key skills">
+              <span class="tag">Managed Security Services</span>
+              <span class="tag">SOC</span>
+              <span class="tag">Threat Intelligence</span>
+              <span class="tag">AI-Driven Security Operations</span>
+              <span class="tag">MDR</span>
+              <span class="tag">Incident Triage</span>
+            </div>
+          </section>
+
+          <section class="section commitment">
+            <h2>Commitment</h2>
+            <p>
+              If given the opportunity, I will bring consistency, integrity, and a strong analyst mindset to the team. I am ready to learn the operating rhythm of a professional SOC, contribute to investigation quality, and support managed security outcomes that help customers stay ahead of threats.
+            </p>
+            <p>
+              I would be grateful for the chance to discuss how my interest in SOC analysis, threat intelligence, and AI-driven SecOps can support Paladion/Atos security operations.
+            </p>
+          </section>
+        </div>
+
+        <aside class="side-panel" aria-label="Applicant details">
+          <section class="profile-card">
+            <div class="avatar" aria-hidden="true">SC</div>
+            <h2>Shubhankar Chavan</h2>
+            <p class="sub">MIT-ADT University<br />Managed Security Analyst / Threat Analyst applicant</p>
+
+            <div class="contact-list">
+              <a class="contact-link" href="tel:+919657526862"><span class="dot" style="--dot: var(--pal-red);"></span>+91-9657526862</a>
+              <a class="contact-link" href="mailto:shubhankarchavan01@gmail.com"><span class="dot" style="--dot: var(--atos-cyan);"></span>shubhankarchavan01@gmail.com</a>
+              <a class="contact-link" href="https://shubhankargithub.github.io/SHUBHANKAR/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--atos-blue);"></span>Portfolio</a>
+              <a class="contact-link" href="https://github.com/shubhankargithub" target="_blank" rel="noopener"><span class="dot" style="--dot: #ffffff;"></span>GitHub</a>
+              <a class="contact-link" href="https://www.linkedin.com/in/shubhankarchavan/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--pal-red-hot);"></span>LinkedIn</a>
+              <a class="contact-link" href="http://g.co/kgs/Z9ug8w" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--atos-teal);"></span>Google Profile</a>
+            </div>
+          </section>
+
+          <section class="mini-panel soc-card">
+            <div class="radar">SOC</div>
+            <p><strong>Analyst mindset</strong><br />Calm triage, clear notes, threat context, and disciplined escalation.</p>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Career Target</h3>
+            <p>To contribute to a managed security team that detects, investigates, and responds to threats with speed and precision.</p>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Company Links</h3>
+            <p>
+              <a href="https://www.paladion.net/careers" target="_blank" rel="noopener">paladion.net/careers</a><br />
+              <a href="https://in.linkedin.com/jobs/paladion-pune" target="_blank" rel="noopener">LinkedIn Paladion Pune Jobs</a>
+            </p>
+          </section>
+        </aside>
+      </section>
+
+      <footer class="closing">
+        <section class="signature">
+          <p>
+            Sincerely,<br />
+            <strong>Shubhankar Chavan</strong>
+            MIT-ADT University
+          </p>
+          <a class="cta" href="mailto:careers@paladion.net?subject=Application%20for%20Managed%20Security%20Analyst%20%2F%20Threat%20Analyst%20-%20Shubhankar%20Chavan">Email Careers</a>
+        </section>
+
+        <section class="wish">
+          <h2>Wishing Paladion Networks, now part of Atos, continued success and leadership in AI-driven managed detection and response.</h2>
+        </section>
+        <p class="print-note">Prepared as a single-file HTML application letter.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
